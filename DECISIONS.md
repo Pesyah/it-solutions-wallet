@@ -76,12 +76,3 @@ Chosen: The two stateless replicas share PostgreSQL locks, with no process-local
 
 <!-- OWNER: which conventions from .claude/skills you kept, changed or
 removed, and why -->
-
-
-## What I delegated
-
-Chosen: Codex implemented the wallet, adapted the existing NestJS bootstrap, authored tests and documentation, and executed verification. Owner explanations below remain for the applicant.
-
-<!-- OWNER: what you wrote or decided yourself, what you delegated to a
-tool, and how you checked the result -->
-
